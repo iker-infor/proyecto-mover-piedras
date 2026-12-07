@@ -17,6 +17,7 @@ public class GUI {
     }
 
     public static void mostrarMensaje(String mensaje) {
+        System.out.println(mensaje);
     }
 
     public static String pedirAccion() {
