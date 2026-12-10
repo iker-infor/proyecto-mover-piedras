@@ -18,6 +18,18 @@ public class Nivel {
     }
 
     public Personaje buscarPersonaje() {
+        int filas = getFilas();
+        int columnas = getColumnas();
+
+        for (int i = 0; i < filas; i++) {
+            for (int j = 0; j < columnas; j++) {
+                if ()
+
+            }
+
+        }
+
+
         return null;
     }
 

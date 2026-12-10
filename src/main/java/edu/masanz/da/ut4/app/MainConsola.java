@@ -8,7 +8,8 @@ public class MainConsola {
 
     public static void main(String[] args) {
 
-
-        System.out.println(Util.generarNivel(3));
+        Nivel nivel = Util.generarNivel(2);
+        nivel.mostrarMapa();
+        System.out.println(Util.getTotalNiveles());
     }
 }
