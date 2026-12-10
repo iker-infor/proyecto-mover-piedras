@@ -8,24 +8,27 @@ import java.util.Scanner;
 public class Util {
 
     public static Nivel generarNivel(int n) {
-    int nivelActual= 0;
-    String titulo  = "";
-    String nivelEscrito = "";
+
+        String nivelEscrito = "";
+        String titulo;
+        Nivel nivel =new Nivel("","",n);
 
         for (int i = 0; i < Const.NIVELES.length(); i++) {
             if (Const.NIVELES.substring(i, i + 1).equals("-")){
-                nivelAct ual++;
+                nivelEscrito =Const.NIVELES.substring(i);
+                System.out.println(Const.NIVELES.substring(i));
+                nivel.siguienteNivel();
             }
 
         }
-        if (nivelActual == 1){
+        if (n == 1){
             titulo = "Primer empuje";
-        }else if (nivelActual == 2){
+        }else if (n == 2){
             titulo= "Dos entregas";
         }else {
             titulo= "Tres caminos";
         }
-        return new Nivel(titulo, nivelEscrito, nivelActual);
+        return new Nivel(titulo, nivelEscrito, n);
     }
 
     public static int getTotalNiveles() {

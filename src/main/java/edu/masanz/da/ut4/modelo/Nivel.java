@@ -6,7 +6,15 @@ import edu.masanz.da.ut4.vista.consola.GUI;
 
 public class Nivel {
 
+    private String titulo;
+    private String nivelEscri;
+    private int numNivel= 0;
+
+
     public Nivel(String titulo, String nivel, int numNivel) {
+        this.titulo = titulo;
+        this.nivelEscri = nivel;
+        this.numNivel = numNivel;
     }
 
     public Personaje buscarPersonaje() {
@@ -54,6 +62,7 @@ public class Nivel {
     }
 
     public void siguienteNivel() {
+        numNivel++;
     }
 
     public int getNumNivel() {
