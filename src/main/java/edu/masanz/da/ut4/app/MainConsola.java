@@ -8,8 +8,30 @@ public class MainConsola {
 
     public static void main(String[] args) {
 
-        Nivel nivel = Util.generarNivel(2);
-        nivel.mostrarMapa();
-        System.out.println(Util.getTotalNiveles());
+        GUI.mostrarTitulo();
+        GUI.mostrarMenu();
+
+        Nivel nivel = Util.generarNivel(0);
+        String accion = "";
+
+        while (!accion.equals("0")) {
+            GUI.mostrarMensaje("\nNivel " + (nivel.getNumNivel() + 1) + ": " + nivel.getTitulo());
+            nivel.mostrarMapa();
+
+            accion = GUI.pedirAccion();
+            nivel.gestionarAccion(accion);
+
+            if (nivel.estaTerminada()) {
+                nivel.mostrarMapa();
+                GUI.mostrarMensaje("Nivel completado!");
+
+                if (nivel.getNumNivel() + 1 < Util.getTotalNiveles()) {
+                    nivel.siguienteNivel();
+                } else {
+                    GUI.mostrarMensaje("Enhorabuena! Has completado todos los niveles");
+                    accion = "0";
+                }
+            }
+        }
     }
 }

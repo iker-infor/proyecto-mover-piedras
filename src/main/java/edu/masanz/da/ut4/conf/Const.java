@@ -8,6 +8,8 @@ public class Const {
     public static final String LIBRE = ".";
     public static final String COLOCADA = "*";
     public static final String SUPERPUESTO = "+";
+    public static final int MAX_COLUMNAS = 6;
+    public static final int MAX_FILAS = 5;
 
     public static final String NIVELES =
             "Primer empuje\n"

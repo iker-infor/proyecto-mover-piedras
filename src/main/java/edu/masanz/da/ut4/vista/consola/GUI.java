@@ -7,15 +7,31 @@ public class GUI {
 
 
     public static void mostrarTitulo() {
+
+        System.out.println("PROYECTO UT4");
     }
 
     public static void mostrarMenu() {
+        System.out.println("---------------------------");
+        System.out.println("----El proyecto de Iker----");
+        System.out.println("---------------------------");
+        System.out.println("Tablero de acciones: ");
+        System.out.println("W. Mover arriba: ");
+        System.out.println("S. Mover abajo: ");
+        System.out.println("D. Mover derecha: ");
+        System.out.println("A. Mover izquierda: ");
+        System.out.println("0. Salir ");
+
     }
 
     public static void mostrarCasilla(String simbolo) {
+
+        System.out.print("["+simbolo+"]");
+
     }
 
     public static void nuevaLinea() {
+        System.out.println();
     }
 
     public static void mostrarMensaje(String mensaje) {
@@ -23,6 +39,14 @@ public class GUI {
     }
 
     public static String pedirAccion() {
-        return null;
+
+        Scanner scanner = new Scanner(System.in);
+        System.out.println("Introduce una acción:");
+        String accion = scanner.nextLine();
+
+        if (accion.isBlank()){
+            return "0";
+        }
+        return accion.toUpperCase();
     }
 }
